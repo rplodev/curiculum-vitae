@@ -149,7 +149,7 @@ experiences:
             * Systèmes d'exploitation : Microsoft Windows, Linux Debian
             * Simulation virtualisée : Eve-ng, PnetLab
             * DocAsCode : Gitlab CI + Mkdocs ou Quarto/Typst
-            * FinOps : Gitlab CI + YAML + Custom stack HTML/Typer/JS
+            * FinOps : Gitlab CI + YAML + Custom stack HTML/Tabler/JS
             * NetOps : Gitlab CI + Python
             * NSoT : Netbox, Nautobot
             * Conteneurisation : Docker
