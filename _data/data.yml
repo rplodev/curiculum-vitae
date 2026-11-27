@@ -6,7 +6,7 @@ sidebar:
 
     # Profile information
     name: Romuald PALOMO
-    tagline: Ingénieur Expert en Sécurité Réseaux et Télécommunications
+    tagline: Manager d'équipe d'architectes réseaux et de chefs de projets réseaux
     avatar: romuald_palomo.jpg  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
@@ -108,23 +108,23 @@ experiences:
         details: |
           Au sein d'une équipe de 12 personnes, mes attributions sont les suivantes :
             * Assurer les tâches d'encadrement des ressources de la section (internes, prestataires et apprenti),
-            * Assurer le suivi financier suivi du budget et des commandes,
-            * Suivre les marchés publics à la charge de la section (3 marchés ministériels >200M€ur),
-            * Porter au niveau des diverses entités du Ministère, l'orientation de la DTNUM pour le domaine réseaux,
+            * Assurer le suivi financier (gestion budgétaire et commandes),
+            * Suivre la passation et la gestion des marchés publics à la charge de la section (3 marchés ministériels >200M€ur),
+            * Proposer la doctrine pour le domaine réseaux et en assurer la communication auprès des diverses entités du Ministère,
             * Accompagner, superviser et orienter les travaux techniques d'une équipe d'architectes réseaux et de chefs de projets,
             * Gérer le plan de charge et les priorités,
             * Gérer le recrutement,
             * Assurer le mentorat d'un apprenti en Master 1,
-            * Assurer le reporting montant et descandant, ainsi que le dialogue avec les partenaires internes et externes,
+            * Assurer le reporting montant et descandant, ainsi que le dialogue avec les partenaires internes et externes.
 
       - role: Correspondant SSI du Bureau Réseaux (tâche annexe)
         time: 2026 - Aujourd'hui
         company: Ministère de l'Intérieur - Direction de la Transformation Numérique (DTNUM), Paris
         details: |
           Mes attributions sont les suivantes : 
-            * Suivre les alertes de sécurité, leur impact et leur remédiation pour les assets matériels et logiciels du Bureau Réseaux,
+            * Suivre les alertes de sécurité, leurs impacts et leurs remédiations pour les assets matériels et logiciels du Bureau Réseaux,
             * Suivre les processus d'homologation des systèmes du Bureau Réseaux,
-            * Contribuer au dialogue de la filière SSI de la Sous-Direction des Architectures Sécurisées (SDAS).
+            * Représenter le Bureau Réseaux dans les échanges avec les parties prenantes de la filière SSI de la Sous-Direction des Architectures Sécurisées (SDAS).
 
       - role: Ingénieur Expert en Sécurité Réseaux
         time: 2025 - Aujourd'hui
