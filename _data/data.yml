@@ -43,13 +43,13 @@ sidebar:
 career-profile:
     title: A propos
     summary: |
-      Après une carrière militaire relativement singulière par les fonctions que j'ai occupées et la reprise d'un parcours académique, j'ai eu la chance d'explorer au sein de l'industrie de défense les différentes facettes des métiers d'un Ingénieur Réseaux et Télécom, telles que l'Exploitation, l'Intégration, la Conception et la Spécification, ainsi que l'Architecture de systèmes sécurisés complexes.
+      Après une carrière militaire aux multiples facettes et la reprise d'un parcours académique, j'ai eu la chance d'explorer au sein de l'industrie de défense les différentes facettes des métiers d'un ingénieur Réseaux et Télécom, telles que l'exploitation, l'intégration, la conception et la spécification, ainsi que l'architecture de systèmes sécurisés complexes.
 
-      Œuvrant aujourd'hui dans la fonction publique d'Etat, je contribue à la conception, l'architecture et le pilotage de la mise en service de systèmes de Télécommunications et Réseaux Sécurisés ainsi qu'à leur Automatisation et leur Supervision.
+      Œuvrant aujourd'hui dans la fonction publique d'Etat, en position de management d'une équipe d'architectes réseaux et de chefs de projets seniors, je contribue à la conception, l'architecture et au pilotage de la mise en service de systèmes de Télécommunications et Réseaux sécurisés ainsi qu'à leur automatisation et leur supervision.
 
       Convaincu des bienfaits de l'utilisation de systèmes à logiciel prépondérant, je m'épanouis dans la conception, l'intégration et l'automatisation de systèmes sécurisés complexes basés sur de l'Open Source notamment dans des environnements de Réseaux et de Télécommunications contraints, hautement sécurisés et à forte criticité.
 
-      Je m'efforce chaque jour d'améliorer mes compétences par le suivi de parcours de formations académiques, industriels et/ou auto-didactiques.
+      Je m'efforce chaque jour d'améliorer mes compétences par le suivi de parcours de formations académiques, industriels et/ou auto-didactiques, accompagnés d'une veille technologique proactive.
 
 education:
     title: Formation
@@ -100,8 +100,32 @@ certifications:
         details:
 
 experiences:
-    title: Experiences professionnelles
+    title: Expériences professionnelles
     info:
+      - role: Chef de la Section Etudes et Projet Réseaux
+        time: 2026 - Aujourd'hui
+        company: Ministère de l'Intérieur - Direction de la Transformation Numérique (DTNUM), Paris
+        details: |
+          Au sein d'une équipe de 12 personnes, mes attributions sont les suivantes :
+            * Assurer les tâches d'encadrement des ressources de la section (internes, prestataires et apprenti),
+            * Assurer le suivi financier suivi du budget et des commandes,
+            * Suivre les marchés publics à la charge de la section (3 marchés ministériels >200M€ur),
+            * Porter au niveau des diverses entités du Ministère, l'orientation de la DTNUM pour le domaine réseaux,
+            * Accompagner, superviser et orienter les travaux techniques d'une équipe d'architectes réseaux et de chefs de projets,
+            * Gérer le plan de charge et les priorités,
+            * Gérer le recrutement,
+            * Assurer le mentorat d'un apprenti en Master 1,
+            * Assurer le reporting montant et descandant, ainsi que le dialogue avec les partenaires internes et externes,
+
+      - role: Correspondant SSI du Bureau Réseaux (tâche annexe)
+        time: 2026 - Aujourd'hui
+        company: Ministère de l'Intérieur - Direction de la Transformation Numérique (DTNUM), Paris
+        details: |
+          Mes attributions sont les suivantes : 
+            * Suivre les alertes de sécurité, leur impact et leur remédiation pour les assets matériels et logiciels du Bureau Réseaux,
+            * Suivre les processus d'homologation des systèmes du Bureau Réseaux,
+            * Contribuer au dialogue de la filière SSI de la Sous-Direction des Architectures Sécurisées (SDAS).
+
       - role: Ingénieur Expert en Sécurité Réseaux
         time: 2025 - Aujourd'hui
         company: Ministère de l'Intérieur - Direction de la Transformation Numérique (DTNUM), Paris
@@ -113,7 +137,9 @@ experiences:
             * Suivi technique de marchés publics, notamment pour les technologies POL/GPON,
             * Contribution à la rédaction de CCTP et au dépouillement des appels d'offres relatifs,
             * Expertise technique dans le domaine des réseaux de transport et d'infrastructure sécurisés,
-            * Expertise technique sur les sujet NetDevOps.
+            * Expertise technique sur les sujet NetDevOps,
+            * Contibutions ponctuelles au profit d'autres sections pour les sujets afférents à la Voix sur IP, 
+            * Conception et développement d'outillage dans un but d'automatisation et de transformation numérique des métiers du Bureau Réseaux (DevOps/NetOps).
           
           Les technologies sont les suivantes :
             * Routage et commutation : CISCO, HPE, Aruba (LAN et WAN)
@@ -122,7 +148,11 @@ experiences:
             * Réseaux de chiffrement : Non divulgable
             * Systèmes d'exploitation : Microsoft Windows, Linux Debian
             * Simulation virtualisée : Eve-ng, PnetLab
+            * DocAsCode : Gitlab CI + Mkdocs ou Quarto/Typst
+            * FinOps : Gitlab CI + YAML + Custom stack HTML/Typer/JS
+            * NetOps : Gitlab CI + Python
             * NSoT : Netbox, Nautobot
+            * Conteneurisation : Docker
             * Langages : Python, Bash
 
       - role: Expert Réseaux et Télécommunications 
