@@ -107,14 +107,12 @@ experiences:
         company: Ministère de l'Intérieur - Direction de la Transformation Numérique (DTNUM), Paris
         details: |
           Au sein d'une équipe de 12 personnes, mes attributions sont les suivantes :
-            * Assurer les tâches d'encadrement des ressources de la section (internes, prestataires et apprenti),
+            * Assurer les tâches d'encadrement des ressources de la section (internes, prestataires et apprenti), et le recrutement associé,
             * Assurer le suivi financier (gestion budgétaire et commandes),
             * Suivre la passation et la gestion des marchés publics à la charge de la section (3 marchés ministériels >200M€ur),
             * Proposer la doctrine pour le domaine réseaux et en assurer la communication auprès des diverses entités du Ministère,
             * Accompagner, superviser et orienter les travaux techniques d'une équipe d'architectes réseaux et de chefs de projets,
             * Gérer le plan de charge et les priorités,
-            * Gérer le recrutement,
-            * Assurer le mentorat d'un apprenti en Master 1,
             * Assurer le reporting montant et descandant, ainsi que le dialogue avec les partenaires internes et externes.
 
       - role: Correspondant SSI du Bureau Réseaux (tâche annexe)
@@ -136,8 +134,7 @@ experiences:
             * Expertise en sécurité des séseaux de transport et d'infrastructure,
             * Suivi technique de marchés publics, notamment pour les technologies POL/GPON,
             * Contribution à la rédaction de CCTP et au dépouillement des appels d'offres relatifs,
-            * Expertise technique dans le domaine des réseaux de transport et d'infrastructure sécurisés,
-            * Expertise technique sur les sujet NetDevOps,
+            * Expertise technique dans le domaine des réseaux de transport et d'infrastructure sécurisés, et sur les sujets NetDevops,
             * Contibutions ponctuelles au profit d'autres sections pour les sujets afférents à la Voix sur IP, 
             * Conception et développement d'outillage dans un but d'automatisation et de transformation numérique des métiers du Bureau Réseaux (DevOps/NetOps).
           
@@ -149,8 +146,7 @@ experiences:
             * Systèmes d'exploitation : Microsoft Windows, Linux Debian
             * Simulation virtualisée : Eve-ng, PnetLab
             * DocAsCode : Gitlab CI + Mkdocs ou Quarto/Typst
-            * FinOps : Gitlab CI + YAML + Custom stack HTML/Tabler/JS
-            * NetOps : Gitlab CI + Python
+            * FinOps/Netops : Gitlab CI + Python + YAML + Custom stack HTML/CSS/JS
             * NSoT : Netbox, Nautobot
             * Conteneurisation : Docker
             * Langages : Python, Bash
@@ -270,22 +266,16 @@ skills:
     title: Compétences &amp; Aptitudes
 
     toolset:
-      - name: Réseaux
-        level: 85%
-      - name: Télécommunications
-        level: 80%
+      - name: Réseaux et Télécoms
+        level: 90%
       - name: Voix et Vidéo sur IP
         level: 95%
       - name: Cybersécurité
         level: 70%
-      - name: Satcom
-        level: 65%
 
       - name: Linux
         level: 85%
-      - name: Python
-        level: 85%
-      - name: Bash
+      - name: Python/Bash
         level: 85%
       - name: Netbox/Nautobot
         level: 80%
