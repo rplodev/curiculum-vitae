@@ -265,9 +265,7 @@ skills:
         level: 95%
       - name: Cybersécurité
         level: 70%
-      - name: Linux
-        level: 85%
-      - name: Python/Bash
+      - name: Linux/Python/Bash
         level: 85%
       - name: Netbox/Nautobot
         level: 80%
