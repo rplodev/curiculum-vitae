@@ -47,7 +47,7 @@ career-profile:
 
       Œuvrant aujourd'hui dans la fonction publique d'Etat, en position de management d'une équipe d'architectes réseaux et de chefs de projets seniors, je contribue à la conception, l'architecture et au pilotage de la mise en service de systèmes de Télécommunications et Réseaux sécurisés ainsi qu'à leur automatisation et leur supervision.
 
-      Convaincu des bienfaits de l'utilisation de systèmes à logiciel prépondérant, je m'épanouis dans la conception, l'intégration et l'automatisation de systèmes sécurisés complexes basés sur de l'Open Source notamment dans des environnements de Réseaux et de Télécommunications contraints, hautement sécurisés et à forte criticité.
+      Convaincu des bienfaits de l'utilisation de systèmes à logiciel prépondérant, je m'épanouis dans la conception, l'intégration et l'automatisation de systèmes sécurisés complexes, basés sur de l'Open Source, notamment dans des environnements de Réseaux et de Télécommunications contraints, hautement sécurisés et à forte criticité.
 
       Je m'efforce chaque jour d'améliorer mes compétences par le suivi de parcours de formations académiques, industriels et/ou auto-didactiques, accompagnés d'une veille technologique proactive.
 
@@ -159,7 +159,7 @@ experiences:
         time: 2022 - 2025
         company: OSIIC - Opérateur des Systèmes d’Information Interministériels Classifiés, Paris
         details: |
-          Mes attributions sont les suivantes :
+          Mes attributions étaient les suivantes :
             * Conception et intégration de systèmes de téléphonie (VoIP, Legacy, Cryptophonie) à haute criticité et hautement sécurisés,
             * Contribution à l'automatisation du déploiement et du maintien en condition de nos systèmes (NetDevOps),
             * Contribution à la définition, à la mise en service et au maintien en condition de réseaux sécurisés,
@@ -183,7 +183,7 @@ experiences:
           
           Mes attributions étaient : 
             * Concevoir l'architecture du Réseau et du Transport,
-            * Assurer le pilotage technique des équipes d'intégration en charge du Réseau, et des équipes de développent en charge du pilotage informatisé du réseau de transport,
+            * Assurer le pilotage technique des équipes d'intégration en charge du Réseau, et des équipes de développement en charge du pilotage informatisé du réseau de transport,
             * Spécifier les évolutions du logiciel de modélisation, de gestion et d'automatisation du Réseau et du Transport,
             * Mener des ateliers de conception pluridisciplinaire.
           
