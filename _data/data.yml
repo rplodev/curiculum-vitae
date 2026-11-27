@@ -267,9 +267,7 @@ skills:
         level: 70%
       - name: Linux/Python/Bash
         level: 85%
-      - name: Netbox/Nautobot
-        level: 80%
-      - name: Docker/Podman
-        level: 65%
+      - name: NetOps
+        level: 75%
 
 footer: >
