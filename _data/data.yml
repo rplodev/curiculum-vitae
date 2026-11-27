@@ -252,7 +252,9 @@ experiences:
           * Préparer et réaliser le déploiement d'équipements informatiques et réseaux dédiés à des systèmes d'information sécurisés de crise, de la définition de l'architecture du site client à la mise en service,
           * Assurer la maintenance et le support aux utilisateurs des systèmes déployés.
 
-      - role: 'Administrateur système de communications embarqué sur Airbus A330'
+      - role: |
+          Administrateur système de communications embarqué  
+          sur Airbus A330 VIP
         time: 2009 - 2014
         company: Secrétariat Général de la Défense et de la Sécurité Nationale, Paris
         details: |
